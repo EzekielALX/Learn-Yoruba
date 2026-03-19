@@ -1,0 +1,5 @@
+frontend:
+  build:
+    context: ./frontend
+    dockerfile: Dockerfile
+
